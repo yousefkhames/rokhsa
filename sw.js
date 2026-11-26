@@ -1,5 +1,5 @@
 /* Offline cache. Bump VERSION when files change. */
-const VERSION = 'rokhsa-v1';
+const VERSION = 'rokhsa-v2';
 const FILES = ['./', 'index.html', 'css/style.css', 'js/signs.js', 'js/questions.js', 'js/core.js', 'js/app.js', 'assets/logo.svg', 'manifest.webmanifest'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));

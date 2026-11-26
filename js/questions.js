@@ -18,7 +18,7 @@
     { id: 'lights', ar: 'الإشارات الضوئية', en: 'Traffic lights', icon: 'light' },
     { id: 'speed', ar: 'السرعات', en: 'Speed', icon: 'speed' },
     { id: 'priority', ar: 'الأولوية والتقاطعات', en: 'Priority and junctions', icon: 'junction' },
-    { id: 'overtaking', ar: 'التخطي', en: 'Overtaking', icon: 'overtake' },
+    { id: 'overtaking', ar: 'التخطي (التجاوز)', en: 'Overtaking', icon: 'overtake' },
     { id: 'lines', ar: 'الخطوط والمسارات', en: 'Lines and lanes', icon: 'lane' },
     { id: 'parking', ar: 'الوقوف والانتظار', en: 'Stopping and parking', icon: 'park' },
     { id: 'safety', ar: 'السلامة والسلوك', en: 'Safety and conduct', icon: 'shield' },

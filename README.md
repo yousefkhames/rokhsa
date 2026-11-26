@@ -28,7 +28,7 @@ Learning the theory part usually means flipping through PDFs of signs and a dry 
 
 ## What you can do
 
-- **Learn the signs.** 35 road signs in five families (priority, prohibition, mandatory, warning, information) with search, filters and a plain-language meaning for each. All artwork is original SVG.
+- **Learn the signs.** 51 road signs in five families (priority, prohibition, mandatory, warning, information) with search, filters and a plain-language meaning for each. All artwork is original SVG.
 - **Read the rules sheet.** Speed limits, signal colours, key rules and the numbers worth memorising, each tied to an article number.
 - **Smart practice.** Ten questions picked from your mistakes first, then what is due for review, then new questions.
 - **Exam simulation.** Ten questions spread across topics, a ten minute countdown, no feedback until the end, pass line at 80%. This is Rokhsa's own practice format, not the official one.
@@ -72,7 +72,7 @@ Plain HTML, CSS and JavaScript. No framework, no build step, no network calls, n
 ```
 index.html          app shell
 css/style.css       design (logical properties for RTL, light/dark, three sizes)
-js/signs.js         35 original SVG signs with bilingual meanings
+js/signs.js         51 original SVG signs with bilingual meanings
 js/questions.js     95 written questions with article references
 js/core.js          pure logic: question building, Leitner boxes, picking, scoring, storage
 js/app.js           UI and screens

@@ -22,6 +22,15 @@ Road signs, traffic rules, quiz modes and a mistake review that brings back what
   <img src="docs/screenshots/home-ar.png" width="230" alt="Arabic right-to-left home screen">
 </p>
 
+## Screenshots
+
+Captured from the live site (https://yousefkhames.github.io/rokhsa/).
+
+<p>
+  <img src="docs/screenshots/live-desktop.png" alt="rokhsa desktop view" width="640">
+  <img src="docs/screenshots/live-mobile.png" alt="rokhsa mobile view" width="200">
+</p>
+
 ## Why
 
 Learning the theory part usually means flipping through PDFs of signs and a dry rulebook. Rokhsa turns the same material into short quizzes. Every wrong answer goes back into a review box and returns at a sensible time, so the things you keep missing are the things you see most.

@@ -416,10 +416,10 @@
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { var m = document.querySelector('.modal-bg'); if (m) m.remove(); return; }
-    if (route() !== 'quiz' || !session || e.target.matches('input,select,textarea')) return;
+    if (route() !== 'quiz' || !session || (e.target.matches && e.target.matches('input,select,textarea'))) return;
     var idx = { '1': 0, '2': 1, '3': 2, '4': 3, a: 0, b: 1, c: 2, d: 3 }[e.key.toLowerCase()];
     if (idx !== undefined && idx < session.items[session.i].opts.length) { answer(idx); e.preventDefault(); }
-    else if ((e.key === 'Enter' || e.key === ' ') && session.answers[session.i] != null && !e.target.matches('button')) { next(); e.preventDefault(); }
+    else if ((e.key === 'Enter' || e.key === ' ') && session.answers[session.i] != null && !(e.target.matches && e.target.matches('button'))) { next(); e.preventDefault(); }
   });
   document.getElementById('lang-btn').addEventListener('click', function () { lang = lang === 'ar' ? 'en' : 'ar'; state.settings.lang = lang; persist(); applyPrefs(); render(true); });
   window.addEventListener('hashchange', function () { render(); document.getElementById('app').focus({ preventScroll: true }); });

@@ -141,6 +141,16 @@ try {
   await shot('08-sign-drill');
   await click('[data-act="quit"]'); await sleep(150);
 
+  // keyboard answering and image-option questions
+  await nav('#/practice'); await click('[data-act="signs"]'); await waitFor('.qcard');
+  await ev(`document.dispatchEvent(new KeyboardEvent('keydown',{key:'2'}))`); await sleep(120);
+  check('keyboard key answers a question', await exists('.fb'));
+  await ev(`document.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter'}))`); await sleep(120);
+  check('Enter moves to the next question', (await text('.count')).includes('2'));
+  let sawImg = false; for (let i = 0; i < 25 && !sawImg; i++) { sawImg = await exists('.opts.imgs'); if (!sawImg) { await click('.opt'); await sleep(50); await click('[data-act="next"]'); await sleep(90); } }
+  check('sign-picture question renders four sign images', sawImg && (await count('.opts.imgs .opt svg')) === 4);
+  await click('[data-act="quit"]'); await sleep(150);
+
   // mark a question
   await nav('#/practice'); await click('[data-act="smart"]'); await waitFor('.star');
   await click('.star'); await sleep(100);

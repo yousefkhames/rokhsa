@@ -45,6 +45,10 @@ Learning the theory part usually means flipping through PDFs of signs and a dry 
   <img src="docs/screenshots/progress-en.png" width="230" alt="Progress screen">
 </p>
 
+All 51 signs in the library (desktop layout):
+
+<p align="center"><img src="docs/screenshots/learn-signs-all-en.png" width="520" alt="All 51 road signs in the sign library"></p>
+
 ## How the review works
 
 Each question lives in a small Leitner box system (boxes 1 to 5). A correct answer moves it up and delays its next appearance (1, 3, 7, then 14 days). A wrong answer sends it back to box 1 and lists it under Mistakes until you answer it correctly. A question counts as mastered from box 4 up, and the readiness gauge is the average share of mastered questions across the nine topics. It measures how well you know this question bank. It does not predict the real exam.
@@ -95,6 +99,8 @@ npm run e2e       # real Chrome click-through over the DevTools protocol (needs 
 ```
 
 The click-through opens the app in headless Chrome and does what a person would: switches language, runs a practice round, creates mistakes and reviews them, runs the timed exam, searches and opens signs, stars a question, changes theme and goal, reloads, and checks that progress survived and that nothing overflows at 360px and desktop widths.
+
+Screenshots are retaken from the live site with `node tests/screenshots.mjs <url> docs/screenshots` and `node tests/signs-shot.mjs <url> docs/screenshots/learn-signs-all-en.png` (needs `puppeteer-core` for the second one).
 
 ## License
 
